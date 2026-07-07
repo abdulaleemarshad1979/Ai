@@ -1,0 +1,6 @@
+{
+  "name": "AI Company Orchestrator",
+  "description": "A collaborative multi-model orchestration platform where AI agents operate as developers, database architects, and QA engineers in simulated or real git workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
